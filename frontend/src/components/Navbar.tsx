@@ -36,7 +36,7 @@ export const Navbar = () => {
 
                 <div className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
                     <Link
-                        to="#"
+                        to="/stocks"
                         className="hover:text-lime-400 transition-colors"
                     >
                         Markets

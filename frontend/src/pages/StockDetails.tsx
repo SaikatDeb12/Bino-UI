@@ -4,7 +4,6 @@ import StockHeader from "@/components/StockHeader";
 import { NavbarMini } from "@/components/NavbarMini";
 import { useParams, Link } from "react-router";
 import { ArrowLeft } from "lucide-react";
-import { TradePanel } from "@/components/TradePanel";
 
 export default function StockDetails() {
     const { stockId } = useParams();
@@ -30,16 +29,12 @@ export default function StockDetails() {
                 <StockHeader symbol={symbol} />
 
                 <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-12">
-                    <section className="lg:col-span-7 xl:col-span-8 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
+                    <section className="lg:col-span-8 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
                         <PriceChart symbol={symbol} />
                     </section>
 
-                    <section className="lg:col-span-5 xl:col-span-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
+                    <section className="lg:col-span-4 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
                         <Orderbook symbol={symbol} />
-                    </section>
-
-                    <section className="lg:col-span-12 xl:col-span-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
-                        <TradePanel symbol={symbol} />
                     </section>
                 </div>
             </main>

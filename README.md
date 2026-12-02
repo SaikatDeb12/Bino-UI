@@ -1,6 +1,4 @@
-# bun-react-tailwind-shadcn-template
-
-A React + Tailwind + shadcn/ui crypto trading app built on Bun, featuring a markets list, live candlestick charts, and an order book powered by Binance's public API.
+## Bino UI – Mini Crypto Trading App(UI)
 
 ![](https://res.cloudinary.com/ddbv7hbgn/image/upload/v1796236381/Screenshot_2026-12-02_235453_no9o9n.png)
 ![](https://res.cloudinary.com/ddbv7hbgn/image/upload/v1796236381/Screenshot_2026-12-02_235508_wn0wos.png)

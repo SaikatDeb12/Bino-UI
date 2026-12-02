@@ -206,7 +206,6 @@ export const Stocks = () => {
                                                         </p>
                                                     </td>
 
-                                                    {/* 24h Change Column */}
                                                     <td className="px-6 py-4 text-right">
                                                         <div
                                                             className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium ${isPositive
@@ -232,7 +231,7 @@ export const Stocks = () => {
                                                     {/* Action Column */}
                                                     <td className="px-6 py-4 text-right hidden md:table-cell">
                                                         <Link
-                                                            to="#"
+                                                            to={`/stocks/${market.symbol}`}
                                                             className="inline-flex items-center justify-center rounded-md border border-zinc-700 px-4 py-1.5 text-xs font-semibold text-zinc-300 transition-colors hover:border-lime-500 hover:text-lime-400"
                                                         >
                                                             Trade

@@ -10,6 +10,7 @@ import { useCurrentUser } from "./hooks/useAuth";
 import { CURRENT_USER_QUERY_KEY } from "./lib/auth";
 import { Button } from "./components/ui/button";
 import { Stocks } from "./pages/Stocks";
+import StockDetails from "./pages/StockDetails";
 
 export const App = () => {
     const queryClient = useQueryClient();
@@ -57,6 +58,7 @@ export const App = () => {
                     <Route path="/signup" element={<SignUp />} />
                     <Route path="/profile" element={<Profile />} />
                     <Route path="/stocks" element={<Stocks />} />
+                    <Route path="/stocks/:stockId" element={<StockDetails />} />
                 </Routes>
             </Router>
         </div>

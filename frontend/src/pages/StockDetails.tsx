@@ -30,17 +30,14 @@ export default function StockDetails() {
                 <StockHeader symbol={symbol} />
 
                 <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-12">
-                    {/* Left: Chart */}
                     <section className="lg:col-span-7 xl:col-span-8 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
                         <PriceChart symbol={symbol} />
                     </section>
 
-                    {/* Middle: Orderbook */}
                     <section className="lg:col-span-5 xl:col-span-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
                         <Orderbook symbol={symbol} />
                     </section>
 
-                    {/* Right: Trade panel */}
                     <section className="lg:col-span-12 xl:col-span-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 backdrop-blur-xl">
                         <TradePanel symbol={symbol} />
                     </section>
